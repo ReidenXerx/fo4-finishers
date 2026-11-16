@@ -40,7 +40,7 @@ def main():
     out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "build" / "pack" / "Finishers.esp")
     facts = faction(FIGHT_A, "FinishersFightA", FIGHT_B) + faction(FIGHT_B, "FinishersFightB", FIGHT_A)
     header = field("HEDR", struct.pack("<fiI", 1.0, 2, 0x802))
-    header += field("CNAM", b"Dudu'sButt\0") + field("SNAM", b"Finishers - More and Varied Kill Moves\0")
+    header += field("CNAM", b"DuduPhudu\0") + field("SNAM", b"Finishers - More and Varied Kill Moves\0")
     header += field("MAST", b"Fallout4.esm\0") + field("DATA", struct.pack("<Q", 0))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(record("TES4", 0, header, flags=0x200) + group("FACT", facts))

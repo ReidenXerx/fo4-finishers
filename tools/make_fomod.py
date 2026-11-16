@@ -74,7 +74,7 @@ def main():
     info = """<?xml version="1.0" encoding="UTF-8"?>
 <fomod>
   <Name>Finishers - More and Varied Kill Moves</Name>
-  <Author>Dudu'sButt</Author>
+  <Author>DuduPhudu</Author>
   <Version>{version}</Version>
   <Website>https://github.com/ReidenXerx/fo4-finishers</Website>
   <Description>More melee kill moves, and every one of them in turn.</Description>
