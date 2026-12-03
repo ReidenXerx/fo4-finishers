@@ -1,0 +1,102 @@
+{
+  "mod": "Finishers",
+  "name": "Finishers - More and Varied Kill Moves",
+  "version": "1.0.0",
+  "author": "DuduPhudu",
+  "nexus": 109832,
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "text": [
+        "# Finishers",
+        "Melee kill moves happen far more often, and every kill move a weapon can do comes up in turn.",
+        "",
+        "## What it adds",
+        "- **More kill moves**: fighters try grabs and kill moves much more often. See [[often|More often]].",
+        "- **Early finishes**: a badly hurt target can be finished before the last blow. See [[early|Finishing early]].",
+        "- **Variety**: every kill move your weapon can do is equally likely. See [[variety]].",
+        "- **A test fight**: see it at once. See [[testing|Test fight]].",
+        "- All of it is a switch or a slider in [[settings]].",
+        "> Finishers has no keys. Everything is in MCM."
+      ]
+    },
+    {
+      "id": "often",
+      "title": "More often",
+      "text": [
+        "# Kill moves more often",
+        "The game gives most melee fighters only a 10% chance to try a grab, a paired move or a kill move, and only every 5 seconds.",
+        "With Finishers, a fighter tries at least half the time, every 3 seconds.",
+        "- More kill moves: {setting:Finishers:bMore:Main|On}",
+        "- Special moves tried: {setting:Finishers:fAttempts:Main|50}%",
+        "- Seconds between tries: {setting:Finishers:fAttemptDelay:Main|3}",
+        "NPCs finish NPCs, and you finish them. Against you, kill moves follow the game's own rule.",
+        "",
+        "Next: [[early|Finishing early]]."
+      ]
+    },
+    {
+      "id": "early",
+      "title": "Finishing early",
+      "text": [
+        "# Not only the last blow",
+        "The game plays a kill move only on the exact swing that kills. With Finishers, a target low on health can be finished before that, and it dies in the animation.",
+        "- Target health under: {setting:Finishers:fHealth:Main|30}%",
+        "- Chance per swing: {setting:Finishers:fChance:Main|50}%",
+        "- Your own swings too: {setting:Finishers:bPlayer:Main|On}",
+        "You are never finished early. That stays the game's own rule.",
+        "",
+        "See also [[often|More often]] and [[variety]]."
+      ]
+    },
+    {
+      "id": "variety",
+      "title": "Variety",
+      "text": [
+        "# Every kill move in turn",
+        "Each weapon has a list of kill moves. The game used to play the first few almost every time.",
+        "Finishers evens out the odds of every kill move and paired move, so the same one stops repeating. Shoves and tackles that do not kill keep the game's odds.",
+        "- Every kill move in turn: {setting:Finishers:bVariety:Main|On}",
+        "> This takes effect at the next game start.",
+        "",
+        "Back to the [[overview]]."
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Test fight",
+      "text": [
+        "# See it at once",
+        "Open MCM > Finishers > Testing and press **Start a fight here**.",
+        "Two melee raiders appear in front of you and fight only each other. Close the menu and watch for kill moves.",
+        "- Detailed log: {setting:Finishers:bDetailedLog:Main|Off}",
+        "The detailed log writes every allowed kill move to Documents\\My Games\\Fallout4\\F4SE\\Finishers.log.",
+        "",
+        "Back to the [[overview]]."
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "mcm": true,
+      "text": "Every option in MCM > Finishers, with the values you have set now:"
+    },
+    {
+      "id": "compat",
+      "title": "Compatibility",
+      "text": [
+        "# Requirements",
+        "- Fallout 4 1.10.163, next-gen or the Anniversary Edition",
+        "- F4SE",
+        "- Runtime Database (one DLL for every game version)",
+        "- MCM is optional but recommended: the settings page and the test fight button",
+        "",
+        "# Load order",
+        "Finishers.esp is a light plugin with no record overrides. It only carries the MCM page and two factions for the test fight, so it can sit anywhere in your load order.",
+        "",
+        "Back to the [[overview]]."
+      ]
+    }
+  ]
+}

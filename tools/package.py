@@ -29,6 +29,8 @@ def main():
     (PACK / "F4SE" / "Plugins").mkdir(parents=True)
     shutil.copy2(DLL, PACK / "F4SE" / "Plugins" / "Finishers.dll")
     shutil.copytree(ROOT / "mcm", PACK / "MCM")
+    (PACK / "WikiFramework").mkdir()   # Wiki Framework manual (12-03)
+    shutil.copy2(ROOT / "wiki" / "Finishers.json", PACK / "WikiFramework" / "Finishers.json")
     if "bDetailedLog=0" not in (PACK / "MCM" / "Config" / "Finishers" / "settings.ini").read_text():
         raise SystemExit("the shipped settings.ini must keep the detailed log off")
     subprocess.run([sys.executable, str(ROOT / "tools" / "make_esp.py"), str(PACK / "Finishers.esp")], check=True)
